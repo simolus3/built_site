@@ -1,7 +1,7 @@
 import 'package:file/local.dart';
 import 'package:git/git.dart';
-import 'package:simons_pub_uploader/upload.dart';
 import 'package:tools/sass_package.dart';
+import 'package:tools/upload.dart';
 
 const _version = '2.1.1';
 const _fs = LocalFileSystem();
@@ -22,5 +22,5 @@ Future<void> main() async {
 
   final package =
       SassOnlyPackage(directory, 'picocss', _version, license: 'LICENSE.md');
-  await uploadPackages([package]);
+  await upload([package]);
 }

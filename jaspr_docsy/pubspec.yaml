@@ -1,6 +1,6 @@
 name: jaspr_docsy
 description: A port of the Docsy documentation theme to jaspr_content.
-version: 0.0.8-beta.0
+version: 0.0.8-beta.1
 
 environment:
   sdk: ^3.13.0
@@ -11,5 +11,5 @@ dependencies:
   universal_web: ^1.1.1
 
   bootstrap:
-    hosted: https://pub-simonbinder-eu.fsn1.your-objectstorage.com
+    hosted: https://pub.simonbinder.eu
     version: ^5.3.8

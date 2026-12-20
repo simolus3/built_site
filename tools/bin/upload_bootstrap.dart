@@ -1,9 +1,9 @@
 import 'package:file/local.dart';
 import 'package:git/git.dart';
-import 'package:simons_pub_uploader/upload.dart';
 import 'package:tools/sass_package.dart';
+import 'package:tools/upload.dart';
 
-const _version = '5.3.8';
+const _version = '5.3.9';
 const _fs = LocalFileSystem();
 
 Future<void> main() async {
@@ -21,5 +21,5 @@ Future<void> main() async {
   );
 
   final package = SassOnlyPackage(directory, 'bootstrap', _version);
-  await uploadPackages([package]);
+  await upload([package]);
 }
